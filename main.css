@@ -1,0 +1,23 @@
+*{margin: 0;
+padding: 0;
+box-sizing: border-box;}
+.img{float: left;
+width: calc((100% - 40px ) / 3);
+margin-right: 20px;}
+
+img {width: 100%;
+display: block;}
+.clearfix{clear: both;}
+h1{text-align: center;
+margin-top: 15px;
+margin-bottom: 15 px;}
+
+h2{text-align:center;
+margin-top: 10px;}
+p{text-align: center;
+color: rgb(94, 94, 94);
+margin-top: 10px;}
+.last {margin-right: 0;}
+.two {margin-top: 20px;}
+.para1 {margin-bottom: 8px;}
+.PORTFOLIO-items {padding: 35px;}
